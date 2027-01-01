@@ -215,13 +215,13 @@ importers:
         version: 9.1.0(supports-color@7.2.0)
       '@rebeccastevens/eslint-config':
         specifier: 3.10.0
-        version: 3.10.0(3678f157591e3f7f89a1c7df52ecfb3a)
+        version: 3.10.0(3d7dcdef6cf59cc1aed7f32b93d55099)
       '@rollup/plugin-typescript':
         specifier: 12.4.0
         version: 12.4.0(rollup@4.71.1)(tslib@2.9.1)(typescript@6.0.3)
       '@stylistic/eslint-plugin':
-        specifier: 6.0.1
-        version: 6.0.1(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))
+        specifier: 6.1.2
+        version: 6.1.2(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))
       '@types/node':
         specifier: 20.19.43
         version: 20.19.43
@@ -1685,8 +1685,8 @@ packages:
     resolution: {integrity: sha512-ZXfg7MT3AT9ZOq/hgzbqNc01zVPG+PFkr+kbB2OHlMcNrtvK10ZPkNgy38MqTErjNeajh4VG1sSSv5zIyjOXxg==}
     engines: {node: '>=22.18.0'}
 
-  '@stylistic/eslint-plugin@6.0.1':
-    resolution: {integrity: sha512-7nyi2RmGIuzBYGq5C8cFaoQsh+COfo6oHMWCygzg2iaqJJ4RDThaKCMYRkkOUAQWv80R7sbBbpuKZfulH7bFcw==}
+  '@stylistic/eslint-plugin@6.1.2':
+    resolution: {integrity: sha512-U3zYQc9E3MrVRhL9sl8xzR7qpde3qE6aD6kEPrIQy8nDtuLNUbZCyAqs3/I8RZkES4b91UCU+WPFUvJ5Zdr93A==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
     peerDependencies:
       eslint: ^9.0.0 || ^10.0.0
@@ -4900,7 +4900,7 @@ snapshots:
     dependencies:
       tinyexec: 1.4.0
 
-  '@rebeccastevens/eslint-config@3.10.0(3678f157591e3f7f89a1c7df52ecfb3a)':
+  '@rebeccastevens/eslint-config@3.10.0(3d7dcdef6cf59cc1aed7f32b93d55099)':
     dependencies:
       '@antfu/install-pkg': 1.1.0
       '@clack/prompts': 1.9.0
@@ -4910,7 +4910,7 @@ snapshots:
     optionalDependencies:
       '@eslint-community/eslint-plugin-eslint-comments': 4.8.1(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))
       '@eslint/markdown': 9.1.0(supports-color@7.2.0)
-      '@stylistic/eslint-plugin': 6.0.1(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))
+      '@stylistic/eslint-plugin': 6.1.2(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))
       '@typescript-eslint/eslint-plugin': 8.74.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)
       '@typescript-eslint/parser': 8.74.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)
       '@typescript-eslint/utils': 8.74.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)
@@ -5104,9 +5104,8 @@ snapshots:
 
   '@streetsidesoftware/unindent@1.0.1': {}
 
-  '@stylistic/eslint-plugin@6.0.1(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))':
+  '@stylistic/eslint-plugin@6.1.2(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))':
     dependencies:
-      '@eslint-community/eslint-utils': 4.10.1(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))
       '@typescript-eslint/types': 8.74.0
       '@typescript-eslint/visitor-keys': 8.74.0
       espree: 11.2.0
